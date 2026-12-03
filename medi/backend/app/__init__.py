@@ -1,1 +1,0 @@
-# MediConnect Backend Application
